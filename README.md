@@ -15,7 +15,7 @@ corepack pnpm@10.32.1 install --frozen-lockfile
 corepack pnpm@10.32.1 dev
 ```
 
-打开 Vite 输出的本地地址。无需登录即可浏览首页商品、打开 `/ai-guide` 看模拟导购，或进入 `/supply-chain` 和 `/dashboard` 看演示数据。购物车与商品详情页还不能演示完整下单流程。商品图片可能请求外部服务，不要用真实账号或个人信息试用。
+打开 Vite 输出的本地地址。无需登录即可浏览首页商品，或打开 `/ai-guide` 看模拟导购。供应链、数据看板、购物车和商品详情是占位页；仓库中的模拟数据和购物车逻辑不代表这些页面已接通。商品图片可能请求外部服务，不要用真实账号或个人信息试用。
 
 `package.json` 中的脚本:`dev`、`build`(`tsc -b && vite build`)、`lint`(`eslint .`)、`preview`、`check`(`tsc -b --noEmit`)、`test`(`node --test test/*.test.cjs`)。
 
