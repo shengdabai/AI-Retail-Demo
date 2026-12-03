@@ -6,12 +6,16 @@ AI 零售网站的前端演示:商品浏览、购物车、AI 导购聊天、供�
 
 Vite 6 + React 18 + TypeScript + Tailwind 3 + Zustand + React Router 7(包管理器 pnpm,有 `pnpm-lock.yaml`)。
 
-## 运行
+## 本地试用
+
+以下命令使用已验证的 Node.js 24 和 pnpm 10.32.1；需要可用的 Corepack。pnpm 11 不读取本项目在 `package.json` 中声明的 `pnpm.overrides`，会导致锁定安装失败。不要为试用而重写锁文件。
 
 ```bash
-pnpm install --frozen-lockfile
-pnpm dev            # = vite
+corepack pnpm@10.32.1 install --frozen-lockfile
+corepack pnpm@10.32.1 dev
 ```
+
+打开 Vite 输出的本地地址。无需登录即可浏览首页商品、打开 `/ai-guide` 看模拟导购，或进入 `/supply-chain` 和 `/dashboard` 看演示数据。购物车与商品详情页还不能演示完整下单流程。商品图片可能请求外部服务，不要用真实账号或个人信息试用。
 
 `package.json` 中的脚本:`dev`、`build`(`tsc -b && vite build`)、`lint`(`eslint .`)、`preview`、`check`(`tsc -b --noEmit`)、`test`(`node --test test/*.test.cjs`)。
 
