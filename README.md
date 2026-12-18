@@ -36,3 +36,21 @@ corepack pnpm@10.32.1 dev
 空购物车运费为零；非空购物车保留原有满 99 免运费、否则 10 的规则。优惠券按商品小计校验门槛，折扣最多抵扣商品金额，金额按分取整。不满足门槛或有效期的已选优惠券会在重算时移除。
 
 登录和注册失败会拒绝 Promise，表单保留错误而不跳转。本项目仍使用演示用户和 token，占位认证不代表真实身份验证；接入真实后端前需确定认证合同与会话方案。
+
+## 目录结构
+
+```text
+.
+├── index.html          # Vite 页面入口
+├── public/             # 静态资源 (favicon.svg)
+├── src/                # React + TypeScript 源码（pages/、components/、stores/、hooks/、lib/、types/）
+├── test/               # 商品、购物车与认证 store 单元测试 (*.test.cjs)
+├── package.json        # pnpm 脚本与依赖声明
+├── pnpm-lock.yaml      # pnpm 依赖锁文件
+├── vite.config.ts      # Vite 构建配置
+└── LICENSE             # MIT 开源许可证
+```
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 开源。
